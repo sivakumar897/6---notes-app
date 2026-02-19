@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pro Notes App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="notes-app">
+    <h1>📝 My Notes</h1>
+
+    <div class="input-section">
+        <input type="text" id="titleInput" placeholder="Note Title">
+        <textarea id="noteInput" placeholder="Write your note..."></textarea>
+        <button onclick="addNote()">Add Note</button>
+    </div>
+
+    <input type="text" id="searchInput" placeholder="Search notes..." onkeyup="searchNotes()">
+
+    <div id="notesContainer" class="notes-container"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
